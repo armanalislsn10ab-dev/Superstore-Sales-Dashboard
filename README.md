@@ -48,7 +48,7 @@ The dashboard allows users to explore:
 
 ## 🖼️ Dashboard Preview
 
-![Superstore Sales Dashboard](Dashboard.png)
+![Superstore Sales Dashboard](DASHBOARD.png)
 
 ## 📁 Files
 
